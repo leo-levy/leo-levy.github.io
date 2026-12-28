@@ -2,207 +2,168 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Your Name</title>
+    <meta name="description" content="Short bio description here." />
     <style>
-      :root {
-        --bg: #f6f4ef;
-        --ink: #171717;
-        --muted: #5a5852;
-        --rule: #d9d5cc;
-        --accent: #171717;
-        --max: 680px;
-      }
-
-      * {
+      /*! modern-normalize v2.0.0 | MIT License | https://github.com/sindresorhus/modern-normalize */
+      *, :after, :before {
         box-sizing: border-box;
       }
 
-      html,
-      body {
-        margin: 0;
-        padding: 0;
-        background: var(--bg);
-        color: var(--ink);
-        font-family: ui-serif, Georgia, "Times New Roman", Times, serif;
-        font-size: 18px;
-        line-height: 1.55;
-        -webkit-font-smoothing: antialiased;
+      html {
+        -webkit-text-size-adjust: 100%;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;
+        line-height: 1.15;
+        -moz-tab-size: 4;
+        -o-tab-size: 4;
+        tab-size: 4;
       }
 
-      main {
-        max-width: var(--max);
-        margin: 0 auto;
-        padding: 56px 20px 96px;
+      body {
+        margin: 0;
+        background-color: #f4f4f4;
+        font-family: Helvetica, sans-serif;
+        line-height: 1.3;
+        margin: 1rem;
+        max-width: 480px;
+      }
+
+      img {
+        height: auto;
+        margin-top: 2rem;
+        width: 100%;
       }
 
       h1 {
-        font-size: clamp(2rem, 5vw, 3rem);
-        line-height: 1.05;
-        letter-spacing: -0.02em;
-        font-weight: 500;
-        margin: 0 0 28px;
+        color: #cfa6d5;
+        font-size: 17vw;
+        left: 50%;
+        margin: 0;
+        mix-blend-mode: difference;
+        pointer-events: none;
+        position: fixed;
+        text-align: center;
+        top: 50%;
+        transform: translate(-50%, -45%);
+        width: 85%;
       }
 
-      p {
-        margin: 0 0 18px;
+      h2 {
+        font-size: 1.25rem;
+        font-weight: inherit;
+        margin-bottom: 0.5rem;
+        margin-top: 2rem;
       }
 
-      a {
-        color: var(--accent);
-        text-decoration: underline;
-        text-underline-offset: 3px;
-        text-decoration-thickness: 1px;
+      .--visually-hidden {
+        clip: rect(0, 0, 0, 0);
+        border: 0;
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        white-space: nowrap;
+        width: 1px;
       }
 
-      a:hover {
-        text-decoration-thickness: 2px;
-      }
-
-      .contacts {
-        margin: 24px 0 32px;
-        font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
-        font-size: 0.9rem;
-        color: var(--muted);
-      }
-
-      .contacts p {
-        margin: 0 0 6px;
-      }
-
-      .portrait {
-        margin: 28px 0 44px;
-      }
-
-      .portrait img {
-        display: block;
-        max-width: 100%;
-        width: 340px;
-        height: auto;
-        border: 1px solid var(--rule);
-      }
-
-      .portrait figcaption {
-        margin-top: 8px;
-        font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
-        font-size: 0.8rem;
-        color: var(--muted);
-      }
-
-      .section-heading {
-        font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
-        font-size: 0.8rem;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--muted);
-        border-top: 1px solid var(--rule);
-        padding-top: 28px;
-        margin: 44px 0 20px;
-      }
-
-      .work-group {
-        margin-bottom: 30px;
-      }
-
-      .work-group h2 {
-        font-size: 1.1rem;
-        font-weight: 600;
-        margin: 0 0 10px;
-      }
-
-      ul.links {
+      ol, ul {
         list-style: none;
         margin: 0;
         padding: 0;
       }
 
-      ul.links li {
-        margin: 0 0 7px;
+      li {
+        margin-bottom: 0.25rem;
+        margin-left: 1.25rem;
+        text-indent: -1.25rem;
       }
 
-      .meta {
-        font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
-        font-size: 0.8rem;
-        color: var(--muted);
-        margin-left: 6px;
+      a:link, a:visited {
+        color: blue;
+      }
+
+      a:active, a:hover {
+        color: blue;
+        -webkit-text-decoration: none;
+        text-decoration: none;
       }
 
       footer {
-        margin-top: 56px;
-        padding-top: 20px;
-        border-top: 1px solid var(--rule);
-        font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
-        font-size: 0.85rem;
-        color: var(--muted);
+        font-size: 0.8em;
+        margin-top: 3rem;
       }
     </style>
   </head>
   <body>
-    <main>
-      <h1>Your Name</h1>
+    <!-- Floating giant blended title -->
+    <h1>Your Name</h1>
 
-      <p>
-        Hey, I’m [Name]! Short intro about what you do, where you’ve worked,
-        and anything you’re proud of. Keep it conversational and direct.
-      </p>
-
-      <div class="contacts">
-        <p>for work / PR: <a href="mailto:you@example.com">you@example.com</a></p>
-        <p>for notes &amp; friends: <a href="mailto:hello@example.com">hello@example.com</a></p>
-        <p><a href="https://example.com">side-project.xyz</a></p>
+    <main class="content">
+      <div>
+        <p>
+          Hey, I’m [Name]! Short conversational intro about what you do, where
+          you’ve worked, and anything you’re proud of.
+        </p>
+        <p>
+          for PR: you@example.com<br />
+          for secret admirers and friends: hello@example.com<br />
+          yourwebsite.com
+        </p>
       </div>
 
-      <figure class="portrait">
-        <!-- Replace with a local image in your repo like ./photo.jpg -->
+      <picture>
+        <!-- Replace with your uploaded image in the repo, e.g. ./photo.jpg -->
         <img
-          src="./me.jpeg"
-          alt="Portrait or candid photo"
+          src="me.jpeg"
+          alt="Your portrait photo"
+          width="1400"
+          height="876"
         />
-        <figcaption>Optional small caption or inside joke.</figcaption>
-      </figure>
+      </picture>
 
-      <div class="section-heading">Select work</div>
+      <div>
+        <p>Select work:</p>
 
-      <section class="work-group">
         <h2>Profiles / Interviews</h2>
-        <ul class="links">
-          <li><a href="#">Subject One</a><span class="meta">Publication</span></li>
-          <li><a href="#">Subject Two</a><span class="meta">Publication</span></li>
-          <li><a href="#">Subject Three</a><span class="meta">Publication</span></li>
+        <ul>
+          <li><a href="#">Profile Link One</a></li>
+          <li><a href="#">Profile Link Two</a></li>
+          <li><a href="#">Profile Link Three</a></li>
         </ul>
-      </section>
 
-      <section class="work-group">
-        <h2>Essays &amp; Reporting</h2>
-        <ul class="links">
-          <li><a href="#">Headline One</a><span class="meta">Outlet</span></li>
-          <li><a href="#">Headline Two</a><span class="meta">Outlet</span></li>
-          <li><a href="#">Headline Three</a><span class="meta">Outlet</span></li>
+        <h2>Essays and Reporting</h2>
+        <ul>
+          <li><a href="#">Essay Link One</a></li>
+          <li><a href="#">Essay Link Two</a></li>
+          <li><a href="#">Essay Link Three</a></li>
         </ul>
-      </section>
 
-      <section class="work-group">
         <h2>Reviews</h2>
-        <ul class="links">
-          <li><a href="#">Work Title One</a><span class="meta">Outlet</span></li>
-          <li><a href="#">Work Title Two</a><span class="meta">Outlet</span></li>
+        <ul>
+          <li><a href="#">Review Link One</a></li>
+          <li><a href="#">Review Link Two</a></li>
+          <li><a href="#">Review Link Three</a></li>
         </ul>
-      </section>
 
-      <section class="work-group">
+        <h2>Scene Reports</h2>
+        <ul>
+          <li><a href="#">Scene Report One</a></li>
+          <li><a href="#">Scene Report Two</a></li>
+        </ul>
+
         <h2>Appearances</h2>
         <p>
-          Mention podcasts, talks, or videos in a single paragraph with inline
-          links—just like an editorial bio.
+          Add a short paragraph listing podcasts, talks, or video appearances
+          with <a href="#">inline links</a>.
         </p>
-      </section>
-
-      <footer>
-        <span>© <span id="y"></span> Your Name</span>
-      </footer>
+      </div>
     </main>
-    <script>
-      document.getElementById("y").textContent = new Date().getFullYear();
-    </script>
+
+    <footer>
+      <a href="#">YOUR INITIALS</a>
+    </footer>
   </body>
 </html>
